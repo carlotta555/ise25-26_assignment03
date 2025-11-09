@@ -68,3 +68,16 @@ Update title and description:
 ```shell
 curl --header "Content-Type: application/json" --request PUT --data '{"id":4,"name":"New coffee","description":"Great croissants","type":"CAFE","campus":"ALTSTADT","street":"Hauptstraße","houseNumber":"95","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos/4 # set correct POS id here and in the body
 ```
+
+#### Aufgabe
+
+Meine Befehle:
+```shell
+curl --header "Content-Type: application/json" --request POST --data '{"name":"Bäckerei Kohlmann","description":"Bad Reviews","type":"BAKERY","campus":"INF","street":"INF 370","houseNumber":"370","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos0/api/pos
+{"id":6,"createdAt":"2025-11-09T00:51:35.359803824","updatedAt":"2025-11-09T00:51:35.359803824","name":"Bäckerei Kohlmann","description":"Bad Reviews","type":"BAKERY","campus":"INF"}'
+```
+
+```shell
+curl --header "Content-Type: application/json" --request PUT --data '{"id":6,"name":"New bakery","description":"Bad reviews","type":"BAKERY","campus":"INF","street":"INF 370","houseNumber":"370","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos/6 # set correct POS id here and in the body 370","houseNumber":"370","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos/6 # set correct POS id here and in the body
+{"id":6,"createdAt":"2025-11-09T00:51:35.359804","updatedAt":"2025-11-09T00:54:18.890868794","name":"New bakery","description":"Bad reviews","type":"BAKERY","campus":"INF","street":"INF 370","houseNumber":"370","postalCode":69117,"city":"Heidelberg"}
+```
